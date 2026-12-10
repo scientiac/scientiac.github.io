@@ -11,5 +11,5 @@ title = "Contact"
 
 * Matrix: @thescientiac:matrix[dot]org
 * Fediverse : @iac@polymaths.social
-* Email : iac@scientiac.space
+* Email : scientiac@3o14.com
 * Signal : if you have my number
