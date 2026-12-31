@@ -7,8 +7,8 @@ writings=["Poems"]
 
 _What makes you feel warm?  
 A friend once dared to ask.  
-This jacket, my blanket!, I said  
-were answers hiding my past._  
+This jacket, my blanket!, I said.  
+Were answers hiding my past._  
 
 _For the cold that's inside me,  
 this weather, it's only a tease.  
