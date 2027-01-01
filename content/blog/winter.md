@@ -22,5 +22,5 @@ The sun's brighter, the other side._
 
 _Sense of warmth, I will remember.  
 Only when I am thinking of you.  
-The memories of us, radiate yellow,  
-when the golden hour is blue._  
+Memories of us, they radiate yellow,  
+even when the golden hour is blue._  
